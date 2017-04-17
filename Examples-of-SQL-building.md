@@ -1,4 +1,4 @@
-###Building a simple select
+### Building a simple select
     Select select = SelectUtils.buildSelectFromTable(new Table("mytable"));
 
 **select** contains now **select * from mytable**.
@@ -11,7 +11,7 @@ Or even simpler, if you do not want to build the right expression tree you can p
 
     Select select = SelectUtils.buildSelectFromTableAndExpressions(new Table("mytable"), "a+b", "test");
 
-###Extending a simple insert
+### Extending a simple insert
 
 ```java
 Insert insert = (Insert)CCJSqlParserUtil.parse("insert into mytable (col1) values (1)");
@@ -46,7 +46,7 @@ insert.getColumns().add(new Column("col3"));
 System.out.println(insert.toString());
 ```
 
-###Replacing String values
+### Replacing String values
 
 Somebody wanted to publish some SQLs but wanted to scramble all concrete values. So here is a little example of how to achieve this. 
 In short a visitor scans through the complete tree, finds all **StringValues** and replaces the 
