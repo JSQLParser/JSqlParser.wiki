@@ -77,11 +77,11 @@ System.out.println(buffer.toString());
 //Result is: SELECT NAME, ADDRESS, COL1 FROM USER WHERE SSN IN (XXXX, XXXX)
 ```
 
-### Replacing more general String values in Statements
+### More general replacing of String values in Statements
 
 This is a more general approach for replacing string and long values in all kinds of statements.
 
-```
+```java
 import net.sf.jsqlparser.JSQLParserException;
 import net.sf.jsqlparser.expression.LongValue;
 import net.sf.jsqlparser.expression.StringValue;
