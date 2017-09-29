@@ -129,3 +129,12 @@ public class ReplaceColumnValues {
     }
 }
 ```
+
+it outputs:
+
+```
+SELECT ?, ? FROM mytable WHERE col = ?
+UPDATE table1 A SET A.columna = ? WHERE A.cod_table = ?
+INSERT INTO example (num, name, address, tel) VALUES (?, ?, ?, ?)
+DELETE FROM table1 WHERE col = ? AND col2 = ?
+```
