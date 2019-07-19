@@ -13,7 +13,7 @@ Also I would like to know about needed examples or documentation stuff.
 
 # Donations
 
-If you want to contribute or help this way, here is the possibility: use the **Sponsors** button.
+If you want to contribute or help this way, here is the possibility: [**Sponsor**](https://www.paypal.me/wumpz).
 
 # Modifications
 JSqlParser is continuously improved. All modifications could be followed at the
