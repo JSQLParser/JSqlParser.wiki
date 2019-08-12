@@ -39,16 +39,16 @@ Now **select** contains **SELECT a, b FROM mytable**.
 Sometime you need to know, what JSqlParser is doing parsing a special SQL statement. So the easiest way to achieve this, is to generate a parser that outputs debug messages. 
 
 1. So clone the JSqlParser repository. 
-1. Open file JSqlParser.jj.
+1. Open file JSqlParser.jjt.
 1. Edit the optione section in this file. Look for special options starting with DEBUG_.
 
-    options{
-        ...
-        DEBUG_PARSER=true;
-        DEBUG_LOOKAHEAD=false ;
-        DEBUG_TOKEN_MANAGER=false;
-        ...
-    }
+    `options{`
+        `...`
+        `DEBUG_PARSER=true;`
+        `DEBUG_LOOKAHEAD=false ;`
+        `DEBUG_TOKEN_MANAGER=false;`
+        `...`
+    `}`
 
 1. Build the parser.
 
