@@ -33,4 +33,4 @@ Therefore the a significant improvement would be *automatic operator precedence*
 
 
 
-The discussion took place (here)<issues/557>. 
+The discussion took place (here)<https://github.com/JSQLParser/JSqlParser/issues/557>. 
