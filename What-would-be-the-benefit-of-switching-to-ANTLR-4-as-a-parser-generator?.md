@@ -27,4 +27,7 @@ After playing around with **JJTree** a bit, I noticed that most of my *significa
 
 * semantic predicates to disable rules are not available but not needed at the moment, lexical states are there
 
-Therefore the a significant improvement would be *automatic operator precedence*, which would result in a smaller grammar.
+Therefore the a significant improvement would be *automatic operator precedence*, which would result in a smaller grammar. A significant disadvantage would be performance. JavaCC (at the moment) outperforms ANTLR 4. 
+
+
+The discussion took place (here)[issues/557]. 
