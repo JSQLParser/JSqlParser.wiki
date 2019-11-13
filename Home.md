@@ -41,7 +41,7 @@ Be sure you added the latest release.
 # Examples
 Find some examples of JSqlParsers usage.
 * Parsing [here](wiki/Examples-of-SQL-parsing). 
-* Building [here](wiki/Examples-of-SQL-building) or [here](wiki/Examples-of-SQL-building2).
+* Building [here](wiki/Examples-of-SQL-building) or [here](wiki/Examples-of-SQL-building--part-2).
 
 * Simple expression evaluation [here](wiki/Example-of-expression-evaluation)
 
