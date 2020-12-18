@@ -31,9 +31,9 @@ To use **JSqlParser** in a maven project you have to include the following depen
 
 ```
 <dependency>
-    <groupId>com.github.jsqlparser</groupId>
-    <artifactId>jsqlparser</artifactId>
-    <version>0.9</version>
+	<groupId>com.github.jsqlparser</groupId>
+	<artifactId>jsqlparser</artifactId>
+	<version>3.2</version>
 </dependency>
 ```
 Be sure you added the latest release.
