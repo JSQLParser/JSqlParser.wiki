@@ -13,6 +13,17 @@ Starting from **stmt** you can use the parsing result.
 
 Starting from **expr** you can use the parsing result.
 
+### Bracket Quotation
+
+Some databases uses bracket quotation for identifiers (SqlServer): `[mytable].[mycolumn]`. **Since version 3 of JSqlParser brackets are considered per default array addressing.** 
+
+To make bracket quotation the default behaviour you have to enable it using:
+
+    CCJSqlParserUtil.parse("select * from mytable", parser -> parser.withSquareBracketQuotation(true));
+
+For example look into #1001.
+
+
 ### Extract table names from SQL
     Statement statement = CCJSqlParserUtil.parse("SELECT * FROM MY_TABLE1");
     Select selectStatement = (Select) statement;
