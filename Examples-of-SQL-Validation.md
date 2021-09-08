@@ -35,7 +35,7 @@ Validation validation = new Validation(Arrays.asList(PostgresqlVersion.V10), sql
 List<ValidationError> errors = validation.validate();
 ```
 
-## SQL Validation FeatuesAllowed
+## SQL Validation FeaturesAllowed
 
 Validate against pre-defined FeaturesAllowed.DML set
 
@@ -76,7 +76,7 @@ FeaturesAllowed myAllowedFeatures = new FeaturesAllowed("myAllowedFeatures")
 
 ## SQL Validation DatabaseMetaDataValidation
 
-Validates meta data such as names of tables, views, columns for their existence or non-existence
+Validates metadata such as names of tables, views, columns for their existence or non-existence
     
 ```java    
 java.sql.Connection connection = ...;
@@ -95,7 +95,7 @@ if (!errors.isEmpty()) {
 }
 ```
     
-## SQL Validation with muliple ValidationCapability's
+## SQL Validation with multiple ValidationCapability's
 
 ```java    
 java.sql.Connection connection = ...;
